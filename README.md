@@ -148,6 +148,10 @@ Ask for the outcome, not a time estimate: “Give my coding agent a prompt to fi
 
 See [Evaluation](EVALUATION.md) for a blind, paired comparison you can run on the same model before deciding whether the new skill actually helps.
 
+## Moonshot mode
+
+Say **“Use Prompt Coach in Moonshot mode”** when you want the model to invent a better method, not just work harder on the first idea. It compares the obvious route with different mechanisms, tests the most promising one against the baseline, and keeps the winner. A useful starting point: [the paste-ready Moonshot block](prompt-coach/references/moonshot.md).
+
 ## Inspiration
 
 I took the goal, context, sources, and expectations checklist from [Microsoft’s Prompt Coach template](https://learn.microsoft.com/en-us/plugins/agent-template-prompt-coach) and reviewed the [public community sample linked from Microsoft’s docs](https://github.com/pnp/copilot-pro-dev-samples/blob/main/samples/da-PromptCoach/appPackage/instruction.txt). This project adapts the ideas, not the code. It skips mandatory intake questions and adds a finish line, a real first test, and a way to keep going when part of the work is blocked.
