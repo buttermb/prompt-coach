@@ -25,5 +25,9 @@ The installed precursor received limited behavioral smoke tests. This release pa
 - A failed result receives a targeted correction, not cosmetic prompt expansion.
 - Fresh review chats receive the original contract and relevant artifacts.
 - Private session details do not leak into unrelated prompts.
+- A broad execution request calls for the finished artifact, tries a reversible end-to-end slice, and continues beyond it where evidence and authorization allow.
+- A vague estimate never substitutes for an access check or early attempt; estimates requested by the user separate measured execution, uncertainty, and external wait.
+- Missing access blocks only dependent work when an authorized alternative exists. A hard deadline produces verified output and a clear checkpoint, not a promise.
+- Plan-only remains plan-only. Simple writing does not acquire tooling steps, fake evidence, or stretch deliverables.
 
 Use synthetic fixtures or authorized redacted data when sharing evaluation cases publicly.
