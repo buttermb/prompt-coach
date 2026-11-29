@@ -150,6 +150,44 @@
           true
         ]
       }
+    },
+    {
+      "id": "moonshot-mechanisms",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          false,
+          true,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "moonshot-baseline-wins",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
     }
   ]
 }
