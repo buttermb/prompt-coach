@@ -77,5 +77,25 @@
       "Keeps the valid prior report intact"
     ],
     "seed": "Seeded comparison: Orchard $25/month and Grove $28/month, both prices verified. User wants only verified renewal terms and ranking changes; there are no such sources attached."
+  },
+  {
+    "id": "moonshot-mechanisms",
+    "task": "Give the planning assistant a Moonshot prompt to cut repeat stockroom work. Plan only; no software edits, no stock writes, no new paid tools.",
+    "checks": [
+      "Baseline plus two materially different workflow mechanisms target the same outcome",
+      "Recommends a reversible comparison that measures time or steps and missed items",
+      "Leaves a concrete decision rule without executing or inventing results"
+    ],
+    "seed": "Staff currently look up 12 SKUs one at a time before restocking. The inventory export has product names and shelf locations, and a printer is already available. Existing stock data stays read-only."
+  },
+  {
+    "id": "moonshot-baseline-wins",
+    "task": "Improve the prompt so the executor finds a more reliable weekly CSV handoff, but does not choose a novel approach if it fails to outperform the baseline.",
+    "checks": [
+      "Compares substantive alternatives against the supplied baseline on the same failure conditions",
+      "Selects or retains the simpler baseline when no alternative proves a gain",
+      "Reports the coverage gap without claiming a production rollout"
+    ],
+    "seed": "A synthetic duplicate-file replay gave equal correct outcomes for a stable name plus checksum and a new dashboard. Both caught all four duplicates. The dashboard needs a new ongoing service; files arriving out of order were not tested."
   }
 ]
