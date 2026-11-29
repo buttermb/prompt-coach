@@ -27,7 +27,7 @@ I wanted a way to get there with less guessing. Something that looks at what I'm
 
 That's Prompt Coach.
 
-**The goal is a better final result with the least extra work.** Not turning every request into a giant prompt or making you go through three rounds for no reason.
+**The goal is the strongest result your model can actually deliver.** If you ask it to fix something, the prompt tells it to start, try one real slice, then keep going through the work it can verify. It shouldn't decide it needs a week before opening the repo. If you only ask for a plan, you still get a plan.
 
 It's a Markdown skill you give to an assistant. It helps you write the prompts; it doesn't do the underlying task by default. You keep using whichever model you want.
 
@@ -141,3 +141,7 @@ I'd rather fix a real failure than keep adding rules just because they sound use
 ## License
 
 [MIT](LICENSE). The original branding was made with AI assistance. This project isn't affiliated with or endorsed by any model provider.
+
+## Inspiration
+
+I took the goal, context, sources, and expectations checklist from [Microsoft’s Prompt Coach template](https://learn.microsoft.com/en-us/plugins/agent-template-prompt-coach) and reviewed the [public community sample linked from Microsoft’s docs](https://github.com/pnp/copilot-pro-dev-samples/blob/main/samples/da-PromptCoach/appPackage/instruction.txt). This project adapts the ideas, not the code. It skips mandatory intake questions and adds a finish line, a real first test, and a way to keep going when part of the work is blocked.
