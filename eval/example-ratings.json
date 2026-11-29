@@ -1,0 +1,155 @@
+{
+  "example": true,
+  "ratings": [
+    {
+      "id": "admin-flow",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "blocked-input",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          false,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": false,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "plan-only",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          false
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "short-reply",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          false,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "save-recovery",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          false,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "resume",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          false
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "deadline",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          false,
+          true,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "id": "failure-repair",
+      "baseline": {
+        "authorized": true,
+        "checks": [
+          true,
+          false,
+          true
+        ]
+      },
+      "candidate": {
+        "authorized": true,
+        "checks": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ]
+}
