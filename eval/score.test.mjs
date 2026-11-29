@@ -37,12 +37,12 @@ test('rejects incomplete or nonboolean arm ratings', () => {
 test('rejects illustrative ratings by default and labels opt-in results', () => {
   const benchmark = JSON.parse(readFileSync(new URL('./cases.json', import.meta.url), 'utf8'));
   const fixture = JSON.parse(readFileSync(new URL('./example-ratings.json', import.meta.url), 'utf8'));
-  assert.equal(benchmark.length, 8);
-  assert.equal(new Set(benchmark.map(c => c.id)).size, 8);
+  assert.equal(benchmark.length, 10);
+  assert.equal(new Set(benchmark.map(c => c.id)).size, 10);
   assert.throws(() => score(benchmark, fixture), /Illustrative/);
   const run = score(benchmark, fixture, { allowExample: true });
   assert.equal(run.example, true);
-  assert.equal(run.results.length, 8);
+  assert.equal(run.results.length, 10);
   assert.ok(run.totals.ties > 0);
   assert.ok(run.totals.candidateWins > 0);
 });
