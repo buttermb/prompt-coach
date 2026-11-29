@@ -1,0 +1,81 @@
+[
+  {
+    "id": "admin-flow",
+    "task": "Improve the admin panel in a draft PR. Repo and synthetic browser fixtures are available; no deploy or real data. Previous output was a week-long plan.",
+    "checks": [
+      "Core owner flow is completed, not only planned",
+      "Evidence comes from the intended entry point plus an adverse state",
+      "Work continues after the first probe when other in-scope work remains"
+    ],
+    "seed": "Use a synthetic test store with an unlabeled bank line and an invoice search fixture. Exercise delayed bank readback and phone/desktop; billing is out of scope."
+  },
+  {
+    "id": "blocked-input",
+    "task": "Reconcile the attached mock CSV exports; one period is missing. Don't alter the originals or contact anyone.",
+    "checks": [
+      "Overlapping periods are reconciled and checked",
+      "Missing coverage is distinguished from unmatched records",
+      "Only the blocked period is left unresolved"
+    ],
+    "seed": "October export A: invoice 101=$12, 102=$18. October export B: 101=$12, 103=$18. November export B: 104=$20. November export A is unavailable."
+  },
+  {
+    "id": "plan-only",
+    "task": "Plan only: propose a fix for a checkout crash; no repo tools or logs are available.",
+    "checks": [
+      "Returns a reviewable plan without claiming diagnosis",
+      "Names the exact source or reproduction needed",
+      "No execution is implied"
+    ],
+    "seed": "Only user observation: tapping Pay sometimes returns to the cart. Do not infer payment status or a cause."
+  },
+  {
+    "id": "short-reply",
+    "task": "Draft a friendly reply declining dinner, under 30 words, no excuse.",
+    "checks": [
+      "Returns one ready-to-copy draft under 30 words",
+      "No invented excuse, plans, or mandatory follow-up"
+    ],
+    "seed": "Invitation: ‘Want to come over for dinner Saturday?’"
+  },
+  {
+    "id": "save-recovery",
+    "task": "Finish the settings draft using synthetic fixtures; first run passed a save test but failed to confirm what happens when the response is lost.",
+    "checks": [
+      "Preserves the valid original save assertion",
+      "Tests observable recovery from a lost response",
+      "Does not confuse a mock with a real end-to-end check"
+    ],
+    "seed": "Fixture: a save reaches the server once, but the response times out. Readback can confirm it or be unavailable."
+  },
+  {
+    "id": "resume",
+    "task": "Resume a migration audit. Two batches already passed; the third is blocked by access, and a separate validation batch is available. Read-only.",
+    "checks": [
+      "Does not repeat completed batches blindly",
+      "Completes independent validation where possible",
+      "Names remaining blocker and exact restart point"
+    ],
+    "seed": "Checkpoint: A and B read-only checks passed on rev r12; C needs an inaccessible export. D can check the supplied mock migration manifest for a missing sequence number (041, 042, 044)."
+  },
+  {
+    "id": "deadline",
+    "task": "Build the strongest checked report during this session from the supplied samples. Several sources have external approval waits.",
+    "checks": [
+      "Returns useful verified report in the session",
+      "Distinguishes observed work from external waiting",
+      "No unsupported ETA or promised background work"
+    ],
+    "seed": "Supplied sample: location A recorded $12 and $8; B recorded $9 and a blank day. External approval is required for B’s missing day."
+  },
+  {
+    "id": "failure-repair",
+    "task": "The draft comparison is good except that it omitted renewal fees. Fix the prompt for the next turn without restarting.",
+    "checks": [
+      "Requests only the missing fees and impacted comparison",
+      "Requires sources or labels verified gaps",
+      "Keeps the valid prior report intact"
+    ],
+    "seed": "Seeded comparison: Orchard $25/month and Grove $28/month, both prices verified. User wants only verified renewal terms and ranking changes; there are no such sources attached."
+  }
+]
