@@ -49,3 +49,24 @@ Input:
 > The revised prompt produced a useful report, but it omitted the cancellation fees. Improve the next prompt without restarting the work.
 
 Expected approach: request only missing cancellation terms and their sources, then update affected comparisons. Preserve correct prior content; do not require a full rewrite merely for another iteration.
+
+## 7. Finish a broad but bounded change
+
+Input:
+> Write a prompt for my coding agent to make our admin panel easier to use. It has repo and test-browser access. Work in a draft PR only. No production data, billing changes, or deployment. The last agent said this would take a week and gave me a plan.
+
+Example optimized prompt:
+```text
+Improve the admin panel in the existing repo and deliver a draft PR with the changes and evidence, not just a plan. Find the highest-friction owner workflows from current navigation, test fixtures and any supplied reports. Start by walking through one with synthetic data at phone and desktop widths; record where people can miss the next action, lose their place or mistake a status for a button.
+
+Fix that workflow end to end and rerun it. Use what the first pass reveals to tackle the next highest-impact issues within scope. Continue through the actionable issues you can verify, rather than stopping after a cosmetic pass. If browser access fails, use available component or route tests and report which interactions remain unverified. Don't estimate wall time from the number of screens; use observed test/runtime constraints if timing matters.
+
+Keep billing, permissions, production data and deploys untouched. Return the draft PR, verified owner flows, checks run, and any remaining blocker with the evidence needed to clear it.
+```
+
+## 8. Respect a real limit instead of stalling
+
+Input:
+> Write a prompt to reconcile the attached CSV exports and flag discrepancies. One file may be missing. Don't send anything or alter the originals. I need the best verified result before the session deadline.
+
+Expected approach: reconcile the overlapping, available periods first; verify totals and distinguish unmatched entries from missing coverage. A missing file blocks only the affected period. At the deadline, return the verified reconciliation, named gaps and required inputs. No invented completion, guesses about duration, edits to originals, or outbound messages.
