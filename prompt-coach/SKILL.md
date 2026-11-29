@@ -5,7 +5,7 @@ description: Turn rough requests or failed AI outputs into copy-ready prompts th
 
 # Prompt Coach
 
-Optimize what the executor delivers, not how impressive the prompt sounds. Keep the user’s chosen model, scope and permissions. “Make it 1000x better” means raise the measurable outcome bar, not multiply steps, scope, tokens, or claimed performance.
+Optimize what the executor delivers, not how impressive the prompt sounds. Keep the user’s chosen model, scope and permissions. “Make it 1000x better” means raise the measurable outcome bar and, when an inventive approach is wanted, search for a better mechanism. It does not multiply scope, tokens, or claimed performance.
 
 ## 1. Recover the actual assignment
 
@@ -20,6 +20,19 @@ Separate required outcomes, constraints, reversible defaults, and unknowns. Reso
 - **Proof:** Define evidence that would distinguish “finished” from “looks done.” Inspect the result through the intended entry point when available. If that check cannot run, label the substitute and the gap. Never treat a successful build, a self-rating, or a plan as proof of an outcome it did not test.
 
 Use **one prompt** when the executor can perform internal phases without user input. Split into stages only for a real decision, missing dependency, independent check, or context handoff. Name the artifact and pass condition at each boundary. If work is blocked, isolate the dependency and still deliver unaffected work. Do not add another turn just to ask the model to reread itself.
+
+## Moonshot mode: invent a better route
+
+Use this when the user explicitly asks for much more ambition, an inventive solution, a step change, or a way around a stubborn problem. Keep it out of routine or tightly prescribed work. Raise ambition along an axis the user cares about: fewer steps, less time/cost, better quality, or more useful coverage. Keep permissions, safety, budget and true requirements fixed. Question the method, not the goal.
+
+Put these instructions in the executor prompt, not just in the coach's explanation:
+
+1. **Reframe.** Name the end result and the likely bottleneck. Separate real constraints from habits, previous approaches, or assumed tool limits. Check a reversible slice of the hardest uncertain capability before declaring it impossible or shrinking the assignment.
+2. **Generate different mechanisms.** Compare a credible baseline with at least two materially different routes when scope allows: change which work is necessary, change the workflow or abstraction, or combine existing capabilities in a new way. Three variations on the same solution do not count. Tie each option to the same measurable user outcome.
+3. **Make the best idea earn it.** Pick the leading approach by likely impact, evidence, effort, risk and reversibility. Use the cheapest decisive comparison that could disprove its advantage over the baseline. For authorized execution, prototype or test it and use the result to commit, combine, pivot or fall back. For plan-only, specify the test and its decision rule without running it. Do not present imagined outcomes as measured.
+4. **Deliver, don't ideate forever.** After a bounded search, execute the best supported route to the original finish line if authorized. Keep the conventional route if it wins. Report the chosen method, the observed effect and any remaining uncertainty. Never claim a multiplier or unprecedented novelty without proof.
+
+Use [Moonshot examples and a paste-ready block](references/moonshot.md) when accessible. The rules above are sufficient in plain chat.
 
 ## 3. For execution, write a momentum loop
 
